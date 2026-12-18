@@ -96,6 +96,6 @@ This is an educational local demo. It uses Express's in-memory session store, wh
 ## Author
 
 **- Harsha TC (1SI24AD064)
-- Teja Raaj E (1SI24AD065)
-- Dharmika V Tumakuru (1SI24AD066)
-- Sushma D (1SI24AD067)**
+  - Teja Raaj E (1SI24AD065)
+  - Dharmika V Tumakuru (1SI24AD066)
+  - Sushma D (1SI24AD067)**
